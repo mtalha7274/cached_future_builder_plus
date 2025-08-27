@@ -1,6 +1,9 @@
 # cached_future_builder_plus
 
 A Flutter widget that extends `FutureBuilder` with intelligent caching capabilities.
+<p align="center">
+  <img src="https://s14.gifyu.com/images/bT29N.gif" alt="Demo GIF" />
+</p>
 
 ## Installation
 

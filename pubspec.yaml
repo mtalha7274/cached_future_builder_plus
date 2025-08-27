@@ -1,6 +1,6 @@
 name: cached_future_builder_plus
 description: "A Flutter widget that extends FutureBuilder with intelligent caching capabilities."
-version: 0.0.1
+version: 0.0.2
 repository: "https://github.com/mtalha7274/cached_future_builder_plus"
 
 environment:
